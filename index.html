@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jon Vinson | Senior Platform & Infrastructure Engineer</title>
+  <meta
+    name="description"
+    content="Resume and portfolio for Jon Vinson, Senior Platform & Infrastructure Engineer focused on Linux, SRE, PostgreSQL, distributed systems, GPU compute, storage, cloud, CDN operations, and observability."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Jon Vinson home">
+        <span class="brand-mark" aria-hidden="true">JV</span>
+        <span>Jon Vinson</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span aria-hidden="true"></span>
+      </button>
+      <ul id="site-nav" class="nav-links">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#systems">Scale</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#accomplishments">Accomplishments</a></li>
+        <li><a class="button button-small" href="resume.pdf">Resume PDF</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-grid">
+        <article class="hero-copy">
+          <p class="eyebrow">Scottsdale / Phoenix, AZ</p>
+          <h1>Jon Vinson</h1>
+          <p class="hero-title">Senior Platform &amp; Infrastructure Engineer</p>
+          <p class="hero-summary">
+            Linux systems engineer and infrastructure reliability operator with deep experience across
+            distributed compute, PostgreSQL reliability, GPU platforms, multi-petabyte storage,
+            CDN/edge operations, automation, observability, incident response, and AWS-backed media workflows.
+          </p>
+          <div class="hero-actions" aria-label="Contact and profile links">
+            <a class="button" href="mailto:jvinson104@gmail.com">Email Jon</a>
+            <a class="button button-secondary" href="https://github.com/jvinson104">GitHub</a>
+            <a class="button button-secondary" href="https://linkedin.com/in/your-linkedin-profile">LinkedIn</a>
+            <a class="button button-secondary" href="resume.pdf">Resume PDF</a>
+          </div>
+        </article>
+
+        <aside class="profile-card" aria-label="GitHub-style profile card">
+          <div class="avatar" aria-hidden="true">JV</div>
+          <h2>Jon Vinson</h2>
+          <p class="muted">Senior Platform &amp; Infrastructure Engineer</p>
+          <dl class="profile-meta">
+            <div>
+              <dt>Location</dt>
+              <dd>Scottsdale / Phoenix, AZ</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:jvinson104@gmail.com">jvinson104@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Target Roles</dt>
+              <dd>Linux · SRE · Platform · Infrastructure · Cloud / Edge</dd>
+            </div>
+            <div>
+              <dt>Work Style</dt>
+              <dd>Remote preferred; hybrid acceptable by role/location.</dd>
+            </div>
+          </dl>
+          <p class="edit-note">Public version: direct contact is email only. Replace placeholder profile and resume links before publishing.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="profile" class="section terminal-section" aria-labelledby="profile-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Career Profile</p>
+        <h2 id="profile-heading">Terminal Snapshot</h2>
+      </div>
+      <div class="terminal" role="region" aria-label="Terminal-style career profile">
+        <div class="terminal-bar" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <pre><code>$ whoami
+Jon Vinson — Senior Platform &amp; Infrastructure Engineer
+
+$ focus --roles
+Linux Systems Engineer
+Site Reliability Engineer
+Platform Engineer
+Infrastructure Engineer
+Cloud / Edge Infrastructure Engineer
+
+$ strengths --summary
+Linux/Unix operations, automation, distributed systems reliability, PostgreSQL
+contention analysis, GPU compute platforms, multi-petabyte storage, CDN edge
+operations, AWS storage/edge services, observability, incident response, and
+production workflow automation.</code></pre>
+      </div>
+    </section>
+
+    <section id="systems" class="section" aria-labelledby="systems-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Systems Operated</p>
+        <h2 id="systems-heading">Production Scale</h2>
+      </div>
+
+      <div class="metric-grid">
+        <article class="metric-card">
+          <strong>800+</strong>
+          <span>Ubuntu/CentOS Linux systems automated and operated with Puppet, Ansible, and Cobbler/PXE.</span>
+        </article>
+        <article class="metric-card">
+          <strong>180 / 360</strong>
+          <span>GPU servers / GPUs supporting AI and high-throughput video-processing workloads.</span>
+        </article>
+        <article class="metric-card">
+          <strong>31.6 PB</strong>
+          <span>Distributed storage environment across NFS, Lustre, and GlusterFS media-ingest pipelines.</span>
+        </article>
+        <article class="metric-card">
+          <strong>100+</strong>
+          <span>Daily SLA tickets managed in NOC leadership across global CDN operations.</span>
+        </article>
+        <article class="metric-card">
+          <strong>$54k/mo</strong>
+          <span>Approximate cost reduction from storage and ingest reliability improvements.</span>
+        </article>
+        <article class="metric-card">
+          <strong>&lt;2ms</strong>
+          <span>Transaction hold time after PostgreSQL contention remediation, down from 500ms+.</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Toolbox</p>
+        <h2 id="skills-heading">Skills</h2>
+      </div>
+
+      <div class="skill-groups">
+        <article class="card">
+          <h3>Linux &amp; Distributed Systems</h3>
+          <div class="chips">
+            <span>Linux/Unix</span><span>Ubuntu</span><span>Red Hat</span><span>CentOS</span>
+            <span>systemd</span><span>Performance tuning</span><span>Distributed systems</span>
+            <span>VMware ESXi</span><span>Virtual machine provisioning</span><span>NFS</span><span>Lustre</span><span>GlusterFS</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Automation &amp; DevOps</h3>
+          <div class="chips">
+            <span>Python</span><span>Bash</span><span>Perl</span><span>Ansible</span>
+            <span>Puppet</span><span>PXE/Cobbler</span><span>Git</span>
+            <span>Git-based deployments</span><span>CI/CD exposure</span><span>Terraform familiar</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>PostgreSQL &amp; Databases</h3>
+          <div class="chips">
+            <span>PostgreSQL operations</span><span>Multi-terabyte PostgreSQL support</span><span>Database reliability</span>
+            <span>Connection pooling</span><span>Lock contention analysis</span><span>pg_stat_activity</span><span>pg_locks</span>
+            <span>Manual vacuum</span><span>Execution plan analysis</span><span>Query optimization</span><span>Indexing</span>
+            <span>MariaDB administration</span><span>Database workflow automation</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Cloud, Edge &amp; Networking</h3>
+          <div class="chips">
+            <span>AWS Route 53</span><span>AWS S3</span><span>AWS Glacier</span><span>AWS VPC</span>
+            <span>Hybrid cloud connectivity</span><span>TCP/IP</span><span>DNS</span><span>CDN operations</span>
+            <span>HTTP/S</span><span>SSL/TLS</span><span>NGINX</span><span>HAProxy</span><span>VPN</span><span>Load balancing</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Observability &amp; Incident Response</h3>
+          <div class="chips">
+            <span>Prometheus</span><span>Grafana</span><span>Nagios</span><span>Splunk</span>
+            <span>Site24x7</span><span>SolarWinds</span><span>Zabbix</span><span>Log analysis</span>
+            <span>SLA operations</span><span>Incident response</span><span>Latency troubleshooting</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Containers, Compute &amp; Compliance</h3>
+          <div class="chips">
+            <span>Docker</span><span>Kubernetes general experience</span><span>GPU compute</span><span>GPU-enabled containers</span>
+            <span>CUDA</span><span>AI workloads</span><span>IAM exposure</span><span>SSL certificate lifecycle</span><span>PCI compliance</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="section-heading">
+        <p class="eyebrow">History</p>
+        <h2 id="experience-heading">Work Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <p class="date">2020–Present · Scottsdale, AZ</p>
+            <h3>iMemories</h3>
+            <p class="role">Senior Linux Systems Administrator, PostgreSQL &amp; Infrastructure Reliability</p>
+            <p>
+              One of four engineers responsible for 24x7 operations of large-scale Linux infrastructure
+              supporting video ingestion, processing, AI workloads, storage, delivery services, application
+              proxies, backend systems, PostgreSQL databases, AWS edge/storage services, and GPU compute.
+            </p>
+            <ul>
+              <li>Troubleshoots and automates 800+ Ubuntu/CentOS systems using Puppet, Ansible, and Cobbler/PXE.</li>
+              <li>Operates and scales 180 GPU servers / 360 GPUs and 31.6 PB distributed storage across NFS, Lustre, and GlusterFS.</li>
+              <li>Owned end-to-end data center deployment of 180 dual-GPU production servers, standardizing bare-metal provisioning, configuration management, monitoring, and lifecycle operations.</li>
+              <li>Serves as primary engineer for configuring, testing, monitoring, and scaling GPU servers supporting AI and video-processing workloads.</li>
+              <li>Built a production compute platform using PXE provisioning and Puppet configuration for large-scale dual-GPU node deployment.</li>
+              <li>Built Prometheus monitoring to track health and operational statistics across the GPU compute fleet.</li>
+              <li>Maintains VMware ESXi hosts and provisions virtual machines for internal application teams.</li>
+              <li>Designed and deployed a Docker-based runtime for video-processing applications, decoupling app upgrades from host OS and workflow software across hundreds of nodes.</li>
+              <li>Replaced DNS round-robin with NGINX load balancing to reduce uneven traffic distribution and improve streaming reliability.</li>
+              <li>Diagnosed and resolved Lustre storage volume issues impacting up to 20% of ingest workflows across 880 VHS ingest nodes, reducing costs by roughly $54,000/month.</li>
+              <li>Developed Python automation for self-healing ingest workflows, storage/S3 cleanup, customer data workflows, and production database workflow automation.</li>
+              <li>Supports multiple multi-terabyte PostgreSQL databases and troubleshoots production contention, slow-query behavior, connection starvation, and lock trees.</li>
+              <li>Resolved PostgreSQL contention from AWS Glacier restore workflows using pg_stat_activity, pg_locks, ActiveMQ queue analysis, Unix log parsing, indexing, and transaction-boundary changes.</li>
+              <li>Reduced transaction hold times from 500ms+ to under 2ms by moving blocking AWS calls outside transactional scope and adding state-column indexes.</li>
+              <li>Managed AWS Route 53, S3, Glacier, VPC, Site24x7, and Nagios monitoring using Python, CLI tooling, and web interfaces.</li>
+              <li>Introduced PCI compliance support and S3 backup/update processes enabling business expansion into Canada.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <p class="date">2015–2019 · Chandler, AZ</p>
+            <h3>Broken Egg Games</h3>
+            <p class="role">Database Administrator</p>
+            <p>
+              First DBA for a startup gaming and eCommerce company, responsible for production MariaDB,
+              web server reliability, hosting migrations, Magento workflows, automation, and recovery work.
+            </p>
+            <ul>
+              <li>Managed web servers and production MariaDB databases for eCommerce and gaming operations.</li>
+              <li>Migrated infrastructure from shared Bluehost hosting to dedicated Nexus instances, resolving hosting conflicts and improving reliability.</li>
+              <li>Upgraded Magento platform workflows and developed Python/API automation for order fulfillment and eCommerce operations.</li>
+              <li>Developed APIs for eCommerce workflows and operational automation.</li>
+              <li>Restored systems after recovery events and resolved critical hosting issues.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <p class="date">2011–2014 · Tempe, AZ</p>
+            <h3>Limelight Networks / Edgio</h3>
+            <p class="role">Systems Engineer / CDN Operations Engineer</p>
+            <p>
+              Tier 3 engineering role for global CDN operations, traffic management, monitoring, automation,
+              storage, edge delivery, and high-severity incident response for a public CDN platform.
+            </p>
+            <ul>
+              <li>Directed global traffic management through DNS routing/manipulation across a worldwide CDN edge platform.</li>
+              <li>Served as Tier 3 escalation for high-severity incidents involving routing anomalies, DNS, HTTP delivery, uneven load distribution, and edge-cache performance.</li>
+              <li>Troubleshot customer-facing latency issues daily across a global CDN environment.</li>
+              <li>Implemented third-generation CDN architecture improvements enabling faster traffic shifts, better cache utilization, and increased resilience during regional outages and high-volume events.</li>
+              <li>Developed Perl and Bash automation for DNS updates, edge monitoring, log analysis, and repeatable operations tasks.</li>
+              <li>Built and maintained monitoring with Nagios, SolarWinds, Zabbix, and Splunk.</li>
+              <li>Collaborated with network engineering, operations, and customer support to support major clients including Disney and Netflix.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-content">
+            <p class="date">2007–2011 · Tempe, AZ</p>
+            <h3>Limelight Networks / Edgio</h3>
+            <p class="role">Network Operations Analyst &amp; Network Shift Lead</p>
+            <p>
+              Progressed from Level 1 to Level 2 Network Operations Technician, Shift Lead, and Network
+              Operations Analyst supporting global CDN operations, customer workloads, production capacity,
+              escalations, and SLA performance.
+            </p>
+            <ul>
+              <li>Supported global CDN operations and high-volume customer workloads.</li>
+              <li>Led NOC shift operations, troubleshooting, escalations, ticket flow, and an SLA queue of 100+ tickets daily.</li>
+              <li>Coordinated with data center remote-hands teams to bring up priority production servers, validate connectivity, troubleshoot hardware/network issues, and restore customer-facing capacity.</li>
+              <li>Maintained critical intermediate caching layers to reduce transit costs and avoid origin-server dependency.</li>
+              <li>Monitored global private-backbone connectivity and mitigated customer-impacting events.</li>
+              <li>Contributed to SLI/SLO/SLA, postmortem, and incident-review processes as part of shift-lead operations.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="accomplishments" class="section" aria-labelledby="accomplishments-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Selected Work</p>
+        <h2 id="accomplishments-heading">Accomplishments &amp; Projects</h2>
+      </div>
+
+      <div class="repo-grid">
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>gpu-fleet-platform</h3></div>
+          <p>Operated and scaled 180 GPU servers / 360 GPUs supporting high-throughput AI and video-processing workloads across 800+ Ubuntu and CentOS systems.</p>
+          <p class="repo-meta">PXE · Puppet · GPU compute · CUDA · Linux</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>dual-gpu-datacenter-deploy</h3></div>
+          <p>Owned end-to-end deployment of 180 dual-GPU production servers, standardizing provisioning, configuration, monitoring, and lifecycle operations.</p>
+          <p class="repo-meta">Bare metal · Data center · Puppet · Monitoring</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>petabyte-storage-ops</h3></div>
+          <p>Operated and maintained 31.6 PB distributed storage built on NFS, Lustre, and GlusterFS for large-scale media ingestion pipelines.</p>
+          <p class="repo-meta">NFS · Lustre · GlusterFS · Media workflows</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>postgres-contention-fix</h3></div>
+          <p>Resolved PostgreSQL contention by tracing locks, moving blocking AWS calls outside transaction scope, adding indexes, and reducing transaction hold times from 500ms+ to under 2ms.</p>
+          <p class="repo-meta">PostgreSQL · pg_stat_activity · pg_locks · AWS Glacier</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>multi-terabyte-postgres-ops</h3></div>
+          <p>Supported multiple multi-terabyte PostgreSQL databases and troubleshot contention, connection-pool exhaustion, lock trees, slow queries, and revenue-critical workflows.</p>
+          <p class="repo-meta">PostgreSQL · Lock analysis · Query optimization</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>gpu-prometheus-observability</h3></div>
+          <p>Built Prometheus monitoring to track health and operational statistics across the iMemories GPU compute fleet.</p>
+          <p class="repo-meta">Prometheus · GPU fleet · Observability</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>ingest-reliability-savings</h3></div>
+          <p>Diagnosed and resolved Lustre issues impacting up to 20% of ingest workflows across 880 VHS ingest nodes, restoring stability and reducing costs by roughly $54,000/month.</p>
+          <p class="repo-meta">Linux · Lustre · Incident response · Cost reduction</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>self-healing-media-workflows</h3></div>
+          <p>Developed Python automation for self-healing ingest workflows, automated storage/S3 cleanup, customer data workflows, and production database automation.</p>
+          <p class="repo-meta">Python · S3 · Workflow automation · Reliability</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>docker-video-runtime</h3></div>
+          <p>Designed and deployed a Docker-based runtime for video-processing applications, separating app upgrades from host OS and workflow software across hundreds of nodes.</p>
+          <p class="repo-meta">Docker · Linux · Media processing</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>streaming-load-balancing</h3></div>
+          <p>Replaced DNS round-robin with NGINX load balancing to reduce CPU spikes and uneven traffic distribution while improving streaming reliability.</p>
+          <p class="repo-meta">NGINX · DNS · HTTP/S · Load balancing</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>aws-pci-backup-processes</h3></div>
+          <p>Introduced PCI compliance support and S3 backup/update processes while managing AWS Route 53, S3, Glacier, VPC, and monitoring services.</p>
+          <p class="repo-meta">AWS · S3 · Glacier · PCI · Route 53</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>vmware-esxi-platform</h3></div>
+          <p>Maintained VMware ESXi hosts and provisioned virtual machines for internal application teams.</p>
+          <p class="repo-meta">VMware ESXi · Virtualization · Internal platforms</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>mariadb-ecommerce-reliability</h3></div>
+          <p>Migrated Broken Egg Games from shared hosting to dedicated instances, resolving hosting conflicts and improving eCommerce reliability.</p>
+          <p class="repo-meta">MariaDB · Magento · Hosting migration</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>ecommerce-automation</h3></div>
+          <p>Upgraded Magento workflows and developed Python/API automation for order fulfillment and eCommerce operations.</p>
+          <p class="repo-meta">Python · APIs · Magento · eCommerce</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>tier3-cdn-incident-response</h3></div>
+          <p>Served as Tier 3 escalation for high-severity CDN incidents involving routing anomalies, DNS, HTTP delivery, uneven load distribution, and edge-cache performance for major customers.</p>
+          <p class="repo-meta">CDN · DNS · HTTP · TCP/IP · Edge cache</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>global-latency-operations</h3></div>
+          <p>Troubleshot customer-facing latency issues daily across a global CDN environment, coordinating with NOC and operations engineering teams.</p>
+          <p class="repo-meta">Latency · CDN · SRE · Customer impact</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>gen3-cdn-architecture</h3></div>
+          <p>Implemented third-generation CDN architecture improvements enabling faster traffic shifts, better cache utilization, and increased resilience.</p>
+          <p class="repo-meta">CDN architecture · Resilience · Traffic management</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>noc-shift-leadership</h3></div>
+          <p>Led NOC operations, managed escalations, coordinated ticket flow, and maintained SLA performance across a queue of 100+ tickets daily.</p>
+          <p class="repo-meta">NOC · SLA · Escalation · Operations leadership</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>remote-hands-capacity-restore</h3></div>
+          <p>Coordinated with data center remote-hands teams to bring up priority servers, validate connectivity, troubleshoot hardware/network issues, and restore production capacity.</p>
+          <p class="repo-meta">Data center · Remote hands · Hardware · Network</p>
+        </article>
+
+        <article class="repo-card">
+          <div class="repo-title"><span aria-hidden="true">●</span><h3>edge-monitoring-automation</h3></div>
+          <p>Built monitoring and automation using Perl, Bash, Nagios, SolarWinds, Zabbix, and Splunk to improve edge visibility and incident response.</p>
+          <p class="repo-meta">Perl · Bash · Nagios · Splunk · Zabbix</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="certifications" class="section" aria-labelledby="certifications-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Credentials</p>
+        <h2 id="certifications-heading">Certifications &amp; Education</h2>
+      </div>
+
+      <div class="two-column">
+        <article class="card">
+          <h3>Red Hat Certified System Administrator</h3>
+          <p>Confirmed certification focused on Linux system administration fundamentals and operational competency.</p>
+        </article>
+        <article class="card">
+          <h3>Arizona State University</h3>
+          <p>Approximately 100 credits toward a Bachelor’s Degree in History.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="section-heading">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-heading">Open to Infrastructure, SRE, Platform, Linux, Cloud, and Edge Roles</h2>
+      </div>
+      <div class="contact-card">
+        <p>
+          Best fit: Linux Systems Engineer, Site Reliability Engineer, Platform Engineer,
+          Infrastructure Engineer, or Cloud / Edge Infrastructure Engineer.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:jvinson104@gmail.com">jvinson104@gmail.com</a>
+          <a href="https://github.com/jvinson104">GitHub profile</a>
+          <a href="https://linkedin.com/in/your-linkedin-profile">LinkedIn placeholder</a>
+          <a href="resume.pdf">Resume PDF placeholder</a>
+        </div>
+        <p class="edit-note">Public posting note: direct contact is email only. Replace placeholder profile and resume links before publishing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> Jon Vinson. Built as a static GitHub Pages resume site.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
